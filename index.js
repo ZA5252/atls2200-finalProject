@@ -23,3 +23,8 @@ digits.forEach((box) => {
         box.value = Math.min(Math.round(seconds), 9);
     });
 });
+
+form.addEventListener('submit', (event) => {
+    event.preventDefault();
+    window.location.href = 'index.html';
+});
